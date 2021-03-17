@@ -22,33 +22,33 @@ para el uso de la api deberá enviar el token en todas las peticiones
 
 ## api/library/<int:pk_library>/
 Permite métodos 'GET', 'POST', 'PUT'
-'GET': Pasando el id de la librería devuelve la librería 
-'POST': Crea una nueva librería
-'PUT': Actualiza la librería
+* 'GET': Pasando el id de la librería devuelve la librería 
+* 'POST': Crea una nueva librería
+* 'PUT': Actualiza la librería
 
 ## api/ library/<int:pk_library>/books/<int:pk_book>/
 Permite método 'GET'
-'GET': Pasando pk_book devuelve los libres que pertenecen a esa librería
+* 'GET': Pasando pk_book devuelve los libres que pertenecen a esa librería
 
 ## api/ book/<int:pk>/ 
 Permite métodos 'GET', 'POST', 'PUT'
-'GET': Pasando el id de la libro devuelve la libro 
-'POST': Crea una nueva libro 
-'PUT': Actualiza la libro 
+* 'GET': Pasando el id de la libro devuelve la libro 
+* 'POST': Crea una nueva libro 
+* 'PUT': Actualiza la libro 
 
 ## api/ book/search?text=”título de libro”
 Permite método 'GET'
-'GET': Pasando ?text=”título de libro” al final de la url devuelve el libro con ese nombre
+* 'GET': Pasando ?text=”título de libro” al final de la url devuelve el libro con ese nombre
 
 ## api/ author/<int:pk>/
 Permite métodos 'GET', 'POST', 'PUT'
-'GET': Pasando el id de la autor devuelve la libro 
-'POST': Crea una nueva autor 
-'PUT': Actualiza la autor 
+* 'GET': Pasando el id de la autor devuelve la libro 
+* 'POST': Crea una nueva autor 
+* 'PUT': Actualiza la autor 
 
 ## api/ lead/
 Permite métodos 'POST'
-'POST': Crea una nueva lead y le envía email
+* 'POST': Crea una nueva lead y le envía email
 
 
 
