@@ -8,6 +8,7 @@ y para que funcione debe crear un archivo .env con lo siguiente:
 EMAIL_PORT= # número de puerto del host de email
 EMAIL_HOST_USER= # email desde el cual va a mandar el mail para el leads
 EMAIL_HOST_PASSWORD= # contraseña del email antes nombrado
+SECRET_KEY = ejemplo: #y4r9sy6i8@)-d9tutro82t#$7x@(fegzl2hqy3anl)up^17c^ 
 
 Debe tener un usuario y contraseña para usar la api (puede usar el comando createsuperuser para hacer pruebas)
 Advertencia: esta app no esta preparada para poner en producción
